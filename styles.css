@@ -1,0 +1,75 @@
+:root{
+  --bg: #0b1220;
+  --card: rgba(255,255,255,.06);
+  --border: rgba(255,255,255,.10);
+}
+
+body{
+  background:
+    radial-gradient(900px 600px at 10% 10%, rgba(13,110,253,.18), transparent 60%),
+    radial-gradient(900px 600px at 90% 20%, rgba(32,201,151,.12), transparent 60%),
+    linear-gradient(180deg, var(--bg), #070b14);
+  min-height: 100vh;
+}
+
+.glass{
+  background: var(--card) !important;
+  border: 1px solid var(--border) !important;
+  backdrop-filter: blur(10px);
+}
+
+.table{
+  --bs-table-bg: transparent;
+}
+
+.table thead th{
+  color: rgba(255,255,255,.75);
+  font-weight: 600;
+  border-bottom-color: rgba(255,255,255,.15);
+}
+
+.table tbody td{
+  color: rgba(255,255,255,.85);
+  border-top-color: rgba(255,255,255,.10);
+}
+
+.navbar{
+  box-shadow: 0 8px 25px rgba(0,0,0,.25);
+}
+
+code{
+  color: rgba(255,255,255,.85);
+}
+
+.searchbox .form-control,
+.searchbox .input-group-text{
+  background: rgba(255,255,255,.08);
+  border-color: rgba(255,255,255,.12);
+  color: rgba(255,255,255,.85);
+}
+
+.searchbox .form-control::placeholder{
+  color: rgba(255,255,255,.45);
+}
+
+.modal-content{
+  background: rgba(20, 26, 40, .92);
+  color: rgba(255,255,255,.92);
+}
+
+.modal .form-control,
+.modal .form-select{
+  background: rgba(255,255,255,.08);
+  border-color: rgba(255,255,255,.15);
+  color: rgba(255,255,255,.9);
+}
+
+.modal .form-control:disabled{
+  opacity: .75;
+}
+
+.alert{
+  background: rgba(13,110,253,.12);
+  border: 1px solid rgba(13,110,253,.25);
+  color: rgba(255,255,255,.85);
+}
